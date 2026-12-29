@@ -1,0 +1,12 @@
+{
+  "name": "agentic-engineering",
+  "description": "Skills and agents from the Agentic Engineering workshop repository.",
+  "owner": { "name": "Ava Collins" },
+  "plugins": [
+    {
+      "name": "agentic-engineering",
+      "source": "./plugins/agentic-engineering",
+      "description": "Groom Linear issues to Ready, review drafts cold, and keep tracker writes consistent."
+    }
+  ]
+}
