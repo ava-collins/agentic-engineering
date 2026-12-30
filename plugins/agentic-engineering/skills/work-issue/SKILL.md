@@ -167,6 +167,9 @@ Run the state script once more, and post the stop comment. Its result is
 `ready for review` only if every row is `met`, `needs CI` or `needs deploy` and the
 verdict is `pass`. Otherwise it is `blocked`, listing what is unresolved.
 
+Post the project update `linear-habits` asks for, without asking first, unless the
+project's `CLAUDE.md` says not to.
+
 Then show Ava:
 
 1. the result, and anything that needs her
