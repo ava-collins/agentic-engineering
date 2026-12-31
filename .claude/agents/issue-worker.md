@@ -1,0 +1,1 @@
+../../plugins/agentic-engineering/agents/issue-worker.md

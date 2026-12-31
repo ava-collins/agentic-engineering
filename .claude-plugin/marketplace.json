@@ -6,7 +6,7 @@
     {
       "name": "agentic-engineering",
       "source": "./plugins/agentic-engineering",
-      "description": "Groom Linear issues to Ready, review drafts cold, and keep tracker writes consistent."
+      "description": "Groom Linear issues to Ready, review drafts cold, take a Ready issue to a reviewed diff, and keep tracker writes consistent."
     }
   ]
 }
