@@ -25,6 +25,21 @@ An issue reaches Ready only after both grooming gates pass:
 A draft that passes the structure script has not been groomed. The script checks
 that the seven fields exist; only the reviewer checks whether they mean anything.
 
+## Checks
+
+A new checkout needs no setup: there are no packages to install. The scripts run
+directly on Node 24.
+
+- `node --test "plugins/agentic-engineering/skills/*/scripts/tests/*.test.ts"`
+- `claude plugin validate .`
+- `claude plugin validate plugins/agentic-engineering`
+
+## Layout
+
+The plugin's source is `plugins/agentic-engineering/`. Most skills and all agents
+under `.claude/` are links to it. Other projects on this Mac load the plugin from
+this checkout, so a change here reaches them before it is merged.
+
 ## Writers
 
 Only the coordinating session writes to Linear. Workers and reviewers propose.
