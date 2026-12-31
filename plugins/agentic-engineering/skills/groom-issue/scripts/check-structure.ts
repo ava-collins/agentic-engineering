@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Structure gate for a workshop issue draft.
+// Structure gate for an issue draft.
 //
 // Reads a draft from the file path given, or from standard input when there is
 // none. A draft has seven fields, each on a line that starts with its label and

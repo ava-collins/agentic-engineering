@@ -1,6 +1,6 @@
 # Agentic Engineering
 
-Workshop repository for the Agentic Engineering Playbook.
+A Claude Code plugin that takes Linear issues from draft to merged pull request. Sessions here load the plugin from this checkout.
 
 ## Where things are tracked
 
@@ -8,12 +8,12 @@ Workshop repository for the Agentic Engineering Playbook.
 - An issue's description is its contract: report progress, evidence and handoffs in comments, never by editing it. Follow the `linear-habits` skill for every Linear write.
 - Work is tracked in the `Agentic Engineering` project, team `AVA`.
 
-| Skill's name | Status here |
-|---|---|
-| Backlog | Backlog |
-| Ready | Todo |
-| In Progress | In Progress, then In Review while a PR is open |
-| Done | Done |
+| Skill's name | Status here                                    |
+| ------------ | ---------------------------------------------- |
+| Backlog      | Backlog                                        |
+| Ready        | Todo                                           |
+| In Progress  | In Progress, then In Review while a PR is open |
+| Done         | Done                                           |
 
 ## Gates
 

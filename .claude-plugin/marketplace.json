@@ -1,6 +1,6 @@
 {
   "name": "agentic-engineering",
-  "description": "Skills and agents from the Agentic Engineering workshop repository.",
+  "description": "Skills and agents that take Linear issues from draft to merged pull request.",
   "owner": { "name": "Ava Collins" },
   "plugins": [
     {
