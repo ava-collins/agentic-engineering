@@ -33,6 +33,10 @@ directly on Node 24.
 - `node --test "plugins/agentic-engineering/skills/*/scripts/tests/*.test.ts"`
 - `claude plugin validate .`
 - `claude plugin validate plugins/agentic-engineering`
+- `node --test "scripts/tests/*.test.ts"`
+- `node scripts/check-docs.ts`
+
+Every doc is linked from the nearest README above it. `check-docs.ts` fails when one is not.
 
 ## Layout
 
